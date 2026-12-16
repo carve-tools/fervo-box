@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="docs/fervo_box_build_guide.pdf"><b>Build guide (PDF)</b></a> ·
+  <b>Build guide (PDF):</b> <a href="docs/fervo_box_build_guide_en.pdf"><b>English</b></a> · <a href="docs/fervo_box_build_guide_pt_BR.pdf"><b>Português (Brasil)</b></a> ·
   <a href="https://github.com/carve-tools/fervo-box/releases/latest"><b>Download the kit</b></a> ·
   <a href="#make-one"><b>Files</b></a> ·
   <a href="https://github.com/carve-tools/fervo-box/issues/new"><b>Open an issue</b></a>
@@ -40,7 +40,7 @@ Inside, a **Novus N1030** PID reads the type K thermocouple of a **Keenovo** bla
 
 ## Make one
 
-The **[build guide](docs/fervo_box_build_guide.pdf)** (A4, 20 pages) walks through every step. These are the files each step needs; every [release](https://github.com/carve-tools/fervo-box/releases) carries them too, plus `fervo-box.zip` with all of them.
+The build guide (A4, 20 pages), in **[English](docs/fervo_box_build_guide_en.pdf)** or **[Português (Brasil)](docs/fervo_box_build_guide_pt_BR.pdf)**, walks through every step. These are the files each step needs; every [release](https://github.com/carve-tools/fervo-box/releases) carries them too, plus `fervo-box.zip` with all of them.
 
 | Step | Files | Guide |
 |---|---|---|
@@ -86,11 +86,12 @@ The full bill of materials, with the enclosure, hardware and supplies, is in cha
 
 ```
 docs/
-  fervo_box_build_guide.pdf     the build guide
+  fervo_box_build_guide_en.pdf      the build guide, English
+  fervo_box_build_guide_pt_BR.pdf   the build guide, Portuguese (Brazil)
 hardware/
-  enclosure/                    sheet metal: STEP files and drawings
-  cheeks/                       hardwood sides: DXF and 1:1 SVG for CAM
-  electrical/                   wiring schematic
+  enclosure/                        sheet metal: STEP files and drawings
+  cheeks/                           hardwood sides: DXF and 1:1 SVG for CAM
+  electrical/                       wiring schematic
 ```
 
 ## Contributing
